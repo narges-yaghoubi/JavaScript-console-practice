@@ -1,7 +1,7 @@
 // Student information
 const name = "Narges Yaghoubi";
 const city = "Tehran";
-const scores = [99, 98, 100];
+const scores = [99, 99.5, 100];
 const courseEndYear = 2027;
 const skills = ["JavaScript", "Python", "Java"];
 
